@@ -4,12 +4,12 @@
 <style>
     .metric-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 24px; }
     .metric-card {
-        background: white; border-radius: 14px; padding: 20px 16px; text-align: center;
+        background: #1a1a1a; border: 1px solid #333; border-radius: 14px; padding: 20px 16px; text-align: center;
         box-shadow: 0 1px 3px rgba(0,0,0,0.06); border: 1px solid rgba(0,0,0,0.04);
     }
     .metric-card .num {
         font-size: 2rem; font-weight: 900; font-family: 'JetBrains Mono', monospace;
-        letter-spacing: -1px; color: #1a1a2e;
+        letter-spacing: -1px; color: #ffffff;
     }
     .metric-card .label {
         font-size: 0.7rem; color: #888; text-transform: uppercase;
@@ -37,15 +37,15 @@
     .daily-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
     .daily-table th {
         text-align: left; padding: 10px 8px; font-size: 0.7rem; color: #888;
-        text-transform: uppercase; letter-spacing: 0.5px; border-bottom: 2px solid #f0f2f5;
+        text-transform: uppercase; letter-spacing: 0.5px; border-bottom: 2px solid #333;
     }
-    .daily-table td { padding: 10px 8px; border-bottom: 1px solid #f0f2f5; }
+    .daily-table td { padding: 10px 8px; border-bottom: 1px solid #333; }
     .daily-table tr:last-child td { border-bottom: none; }
     .daily-table .mono { font-family: 'JetBrains Mono', monospace; font-weight: 600; }
 
     .change-item {
         display: flex; justify-content: space-between; align-items: center;
-        padding: 10px 0; border-bottom: 1px solid #f0f2f5; font-size: 0.85rem;
+        padding: 10px 0; border-bottom: 1px solid #333; font-size: 0.85rem;
     }
     .change-item:last-child { border-bottom: none; }
     .change-old { color: #e74c3c; text-decoration: line-through; font-family: 'JetBrains Mono', monospace; }
@@ -53,10 +53,10 @@
 
     .feature-bar {
         display: flex; align-items: center; gap: 12px; padding: 8px 0;
-        border-bottom: 1px solid #f0f2f5; font-size: 0.85rem;
+        border-bottom: 1px solid #333; font-size: 0.85rem;
     }
     .feature-bar:last-child { border-bottom: none; }
-    .feature-bar .bar-track { flex: 1; height: 8px; background: #f0f2f5; border-radius: 4px; overflow: hidden; }
+    .feature-bar .bar-track { flex: 1; height: 8px; background: #333; border-radius: 4px; overflow: hidden; }
     .feature-bar .bar-fill { height: 100%; background: linear-gradient(90deg, #f5c518, #e6b800); border-radius: 4px; }
     .feature-bar .count { font-family: 'JetBrains Mono', monospace; font-weight: 700; min-width: 40px; text-align: right; }
 
@@ -184,7 +184,7 @@
     {% if summary.recent_changes %}
     <div class="card">
         <div class="section-title">
-            <div class="icon" style="background: #fff3e0;">💰</div>
+            <div class="icon" style="background: rgba(245,197,24,0.15);">💰</div>
             Recent Price Changes
         </div>
         {% for c in summary.recent_changes|reverse %}
